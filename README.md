@@ -34,6 +34,15 @@ Then type questions such as:
 
 `done` ends the session.
 
+## Web page
+
+```
+streamlit run app.py
+```
+
+Opens a chat at http://localhost:8501, reachable only from your own computer. It drives the same
+graph as the command line.
+
 ## State diagram
 
 ```mermaid
@@ -126,7 +135,7 @@ score and writes questions. Ranking, comparisons, "why" answers and verdicts are
 ## Tests
 
 ```
-python -m pytest            # 28 tests with a fake model, no API key needed
+python -m pytest            # 30 tests with a fake model, no API key needed
 python run_scenarios.py     # 6 real conversations, written to docs/test_conversations.md
 ```
 
