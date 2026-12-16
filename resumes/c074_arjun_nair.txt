@@ -1,0 +1,18 @@
+Arjun Nair
+Mobile Developer
+arjun.nair@example.com
+Total experience: 2 years
+
+SUMMARY
+Mobile Developer with 2 years of experience in Flutter, Dart, React Native.
+
+SKILLS
+Flutter, Dart, React Native, Kotlin, REST APIs, Swift
+
+EXPERIENCE
+Mobile Developer, Kestrel Systems (2024 - Present)
+- Wrote automated tests and code reviews for Swift services.
+- Migrated a legacy module to Dart, working with React Native.
+
+EDUCATION
+MCA, 2024

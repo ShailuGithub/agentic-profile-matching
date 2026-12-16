@@ -1,0 +1,24 @@
+Harish Khan
+Mobile Developer
+harish.khan@example.com
+Total experience: 12 years
+
+SUMMARY
+Mobile Developer with 12 years of experience in Flutter, Dart, REST APIs.
+
+SKILLS
+Flutter, Dart, REST APIs, Android, Swift
+
+EXPERIENCE
+Mobile Developer, Harbourlight Digital (2020 - Present)
+- Wrote automated tests and code reviews for REST APIs services.
+- Reduced page or API response time by 60% by tuning REST APIs code.
+- Migrated a legacy module to Android, working with REST APIs.
+
+Mobile Developer, Saffron Grid (2014 - 2020)
+- Led a team of 4 engineers delivering a Android platform.
+- Built and maintained features using Flutter and REST APIs.
+- Wrote automated tests and code reviews for REST APIs services.
+
+EDUCATION
+BCA, 2014

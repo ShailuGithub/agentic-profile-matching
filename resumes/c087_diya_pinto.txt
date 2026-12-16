@@ -1,0 +1,24 @@
+Diya Pinto
+Full Stack Developer
+diya.pinto@example.com
+Total experience: 9 years
+
+SUMMARY
+Full Stack Developer with 9 years of experience in JavaScript, React, Node.js.
+
+SKILLS
+JavaScript, React, Node.js, Java, SQL, Express, AWS, MongoDB
+
+EXPERIENCE
+Full Stack Developer, Kestrel Systems (2022 - Present)
+- Migrated a legacy module to JavaScript, working with SQL.
+- Deployed releases and fixed production issues in AWS.
+- Led a team of 5 engineers delivering a JavaScript platform.
+
+Full Stack Developer, Kestrel Systems (2017 - 2022)
+- Reduced page or API response time by 35% by tuning JavaScript code.
+- Wrote automated tests and code reviews for AWS services.
+- Built and maintained features using Node.js and MongoDB.
+
+EDUCATION
+B.E. Computer Science, 2017

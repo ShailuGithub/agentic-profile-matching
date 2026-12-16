@@ -1,0 +1,24 @@
+Rohan Hegde
+.NET Developer
+rohan.hegde@example.com
+Total experience: 7 years
+
+SUMMARY
+.NET Developer with 7 years of experience in C#, ASP.NET, Docker.
+
+SKILLS
+C#, ASP.NET, Docker, WPF
+
+EXPERIENCE
+.NET Developer, Nimbus Orchard Tech (2023 - Present)
+- Migrated a legacy module to Docker, working with Docker.
+- Built and maintained features using ASP.NET and ASP.NET.
+- Reduced page or API response time by 26% by tuning Docker code.
+
+.NET Developer, Saffron Grid (2019 - 2023)
+- Deployed releases and fixed production issues in WPF.
+- Built and maintained features using WPF and Docker.
+- Reduced page or API response time by 19% by tuning ASP.NET code.
+
+EDUCATION
+MCA, 2019

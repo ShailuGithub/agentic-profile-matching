@@ -1,0 +1,24 @@
+Sneha Gupta
+.NET Developer
+sneha.gupta@example.com
+Total experience: 8 years
+
+SUMMARY
+.NET Developer with 8 years of experience in C#, ASP.NET, SQL Server.
+
+SKILLS
+C#, ASP.NET, SQL Server, Azure, Web API, Angular, Entity Framework, WPF
+
+EXPERIENCE
+.NET Developer, Saffron Grid (2022 - Present)
+- Led a team of 4 engineers delivering a ASP.NET platform.
+- Deployed releases and fixed production issues in Web API.
+- Migrated a legacy module to Web API, working with Azure.
+
+.NET Developer, Cobalt Meadow Solutions (2018 - 2022)
+- Reduced page or API response time by 41% by tuning SQL Server code.
+- Migrated a legacy module to Azure, working with Angular.
+- Deployed releases and fixed production issues in Angular.
+
+EDUCATION
+MCA, 2018

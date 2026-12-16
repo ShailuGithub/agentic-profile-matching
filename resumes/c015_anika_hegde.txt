@@ -1,0 +1,19 @@
+Anika Hegde
+Full Stack Developer
+anika.hegde@example.com
+Total experience: 1 years
+
+SUMMARY
+Full Stack Developer with 1 years of experience in React, Node.js, AWS.
+
+SKILLS
+React, Node.js, AWS, SQL
+
+EXPERIENCE
+Full Stack Developer, Cobalt Meadow Solutions (2025 - Present)
+- Migrated a legacy module to React, working with React.
+- Deployed releases and fixed production issues in SQL.
+- Wrote automated tests and code reviews for SQL services.
+
+EDUCATION
+B.E. Computer Science, 2025

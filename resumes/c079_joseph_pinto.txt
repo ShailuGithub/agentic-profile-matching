@@ -1,0 +1,24 @@
+Joseph Pinto
+Full Stack Developer
+joseph.pinto@example.com
+Total experience: 12 years
+
+SUMMARY
+Full Stack Developer with 12 years of experience in JavaScript, React, Node.js.
+
+SKILLS
+JavaScript, React, Node.js, Express, AWS, Java, SQL
+
+EXPERIENCE
+Full Stack Developer, Saffron Grid (2020 - Present)
+- Wrote automated tests and code reviews for SQL services.
+- Reduced page or API response time by 41% by tuning Java code.
+- Migrated a legacy module to Express, working with Express.
+
+Full Stack Developer, Saffron Grid (2014 - 2020)
+- Wrote automated tests and code reviews for AWS services.
+- Reduced page or API response time by 29% by tuning JavaScript code.
+- Built and maintained features using Node.js and React.
+
+EDUCATION
+B.Sc Computer Science, 2014

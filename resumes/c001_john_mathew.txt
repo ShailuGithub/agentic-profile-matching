@@ -1,0 +1,24 @@
+John Mathew
+Frontend Developer
+john.mathew@example.com
+Total experience: 6 years
+
+SUMMARY
+Frontend Developer with 6 years of experience in React, JavaScript, TypeScript.
+
+SKILLS
+React, JavaScript, TypeScript, Redux, Next.js, Jest
+
+EXPERIENCE
+Frontend Developer, Kestrel Systems (2023 - Present)
+- Led a team of 6 engineers delivering a React platform.
+- Wrote automated tests and code reviews for JavaScript services.
+- Migrated a legacy module to Next.js, working with React.
+
+Frontend Developer, Quillstone Software (2020 - 2023)
+- Reduced page or API response time by 24% by tuning React code.
+- Built and maintained features using Jest and TypeScript.
+- Wrote automated tests and code reviews for TypeScript services.
+
+EDUCATION
+B.Tech Information Technology, 2020

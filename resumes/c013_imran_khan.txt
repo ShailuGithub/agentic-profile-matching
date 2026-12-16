@@ -1,0 +1,24 @@
+Imran Khan
+Python Developer
+imran.khan@example.com
+Total experience: 9 years
+
+SUMMARY
+Python Developer with 9 years of experience in Python, SQL, Docker.
+
+SKILLS
+Python, SQL, Docker, PostgreSQL, AWS, FastAPI, Flask
+
+EXPERIENCE
+Python Developer, Bluefern Labs (2022 - Present)
+- Led a team of 3 engineers delivering a Docker platform.
+- Reduced page or API response time by 26% by tuning AWS code.
+- Built and maintained features using FastAPI and Flask.
+
+Python Developer, Saffron Grid (2017 - 2022)
+- Led a team of 2 engineers delivering a Python platform.
+- Reduced page or API response time by 41% by tuning SQL code.
+- Deployed releases and fixed production issues in FastAPI.
+
+EDUCATION
+MCA, 2017

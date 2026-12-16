@@ -1,0 +1,18 @@
+Anika Gupta
+Full Stack Developer
+anika.gupta@example.com
+Total experience: 2 years
+
+SUMMARY
+Full Stack Developer with 2 years of experience in JavaScript, React, Node.js.
+
+SKILLS
+JavaScript, React, Node.js, MongoDB, Java, SQL, TypeScript, Docker
+
+EXPERIENCE
+Full Stack Developer, Cobalt Meadow Solutions (2024 - Present)
+- Reduced page or API response time by 17% by tuning SQL code.
+- Deployed releases and fixed production issues in Node.js.
+
+EDUCATION
+MCA, 2024

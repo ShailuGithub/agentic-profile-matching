@@ -1,0 +1,24 @@
+Fatima Menon
+Frontend Developer
+fatima.menon@example.com
+Total experience: 6 years
+
+SUMMARY
+Frontend Developer with 6 years of experience in React, JavaScript, TypeScript.
+
+SKILLS
+React, JavaScript, TypeScript, Jest, Redux, Next.js, Angular
+
+EXPERIENCE
+Frontend Developer, Quillstone Software (2023 - Present)
+- Deployed releases and fixed production issues in React.
+- Reduced page or API response time by 17% by tuning Jest code.
+- Wrote automated tests and code reviews for TypeScript services.
+
+Frontend Developer, Quillstone Software (2020 - 2023)
+- Led a team of 2 engineers delivering a Redux platform.
+- Built and maintained features using Jest and TypeScript.
+- Deployed releases and fixed production issues in Angular.
+
+EDUCATION
+B.Sc Computer Science, 2020

@@ -1,0 +1,24 @@
+Rohan Bhat
+DevOps Engineer
+rohan.bhat@example.com
+Total experience: 8 years
+
+SUMMARY
+DevOps Engineer with 8 years of experience in Docker, Kubernetes, Linux.
+
+SKILLS
+Docker, Kubernetes, Linux, Python, Prometheus, Ansible, AWS, Jenkins
+
+EXPERIENCE
+DevOps Engineer, Kestrel Systems (2022 - Present)
+- Led a team of 6 engineers delivering a AWS platform.
+- Reduced page or API response time by 49% by tuning Jenkins code.
+- Wrote automated tests and code reviews for AWS services.
+
+DevOps Engineer, Quillstone Software (2018 - 2022)
+- Built and maintained features using Linux and Docker.
+- Reduced page or API response time by 42% by tuning AWS code.
+- Led a team of 3 engineers delivering a Docker platform.
+
+EDUCATION
+B.Tech Information Technology, 2018

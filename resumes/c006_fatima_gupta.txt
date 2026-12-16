@@ -1,0 +1,24 @@
+Fatima Gupta
+.NET Developer
+fatima.gupta@example.com
+Total experience: 11 years
+
+SUMMARY
+.NET Developer with 11 years of experience in SQL Server, Angular, Docker.
+
+SKILLS
+SQL Server, Angular, Docker, Azure
+
+EXPERIENCE
+.NET Developer, Nimbus Orchard Tech (2021 - Present)
+- Led a team of 5 engineers delivering a Angular platform.
+- Deployed releases and fixed production issues in Angular.
+- Wrote automated tests and code reviews for Azure services.
+
+.NET Developer, Harbourlight Digital (2015 - 2021)
+- Reduced page or API response time by 57% by tuning Azure code.
+- Wrote automated tests and code reviews for Azure services.
+- Led a team of 4 engineers delivering a Angular platform.
+
+EDUCATION
+B.Tech Information Technology, 2015

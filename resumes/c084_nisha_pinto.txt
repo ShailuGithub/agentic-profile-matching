@@ -1,0 +1,18 @@
+Nisha Pinto
+Java Backend Developer
+nisha.pinto@example.com
+Total experience: 3 years
+
+SUMMARY
+Java Backend Developer with 3 years of experience in Java, Spring Boot, SQL.
+
+SKILLS
+Java, Spring Boot, SQL, PostgreSQL, JUnit
+
+EXPERIENCE
+Java Backend Developer, Kestrel Systems (2023 - Present)
+- Reduced page or API response time by 59% by tuning PostgreSQL code.
+- Built and maintained features using Spring Boot and PostgreSQL.
+
+EDUCATION
+B.E. Computer Science, 2023

@@ -1,0 +1,24 @@
+Rohan Shetty
+Python Developer
+rohan.shetty@example.com
+Total experience: 7 years
+
+SUMMARY
+Python Developer with 7 years of experience in Python, SQL, FastAPI.
+
+SKILLS
+Python, SQL, FastAPI, PostgreSQL, AWS
+
+EXPERIENCE
+Python Developer, Saffron Grid (2023 - Present)
+- Deployed releases and fixed production issues in SQL.
+- Built and maintained features using SQL and PostgreSQL.
+- Migrated a legacy module to Python, working with Python.
+
+Python Developer, Tamarind Analytics (2019 - 2023)
+- Led a team of 5 engineers delivering a SQL platform.
+- Deployed releases and fixed production issues in AWS.
+- Built and maintained features using PostgreSQL and Python.
+
+EDUCATION
+B.Sc Computer Science, 2019

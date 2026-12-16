@@ -1,0 +1,24 @@
+Rohan Gupta
+DevOps Engineer
+rohan.gupta@example.com
+Total experience: 5 years
+
+SUMMARY
+DevOps Engineer with 5 years of experience in Docker, Kubernetes, Linux.
+
+SKILLS
+Docker, Kubernetes, Linux, Ansible, Terraform, AWS
+
+EXPERIENCE
+DevOps Engineer, Tamarind Analytics (2024 - Present)
+- Led a team of 5 engineers delivering a AWS platform.
+- Wrote automated tests and code reviews for Docker services.
+- Deployed releases and fixed production issues in AWS.
+
+DevOps Engineer, Kestrel Systems (2021 - 2024)
+- Built and maintained features using Linux and Terraform.
+- Wrote automated tests and code reviews for Linux services.
+- Deployed releases and fixed production issues in Ansible.
+
+EDUCATION
+BCA, 2021

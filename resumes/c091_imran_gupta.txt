@@ -1,0 +1,24 @@
+Imran Gupta
+Frontend Developer
+imran.gupta@example.com
+Total experience: 11 years
+
+SUMMARY
+Frontend Developer with 11 years of experience in JavaScript, TypeScript, Webpack.
+
+SKILLS
+JavaScript, TypeScript, Webpack, Redux, Angular
+
+EXPERIENCE
+Frontend Developer, Bluefern Labs (2021 - Present)
+- Built and maintained features using TypeScript and Redux.
+- Reduced page or API response time by 25% by tuning Angular code.
+- Deployed releases and fixed production issues in Webpack.
+
+Frontend Developer, Nimbus Orchard Tech (2015 - 2021)
+- Led a team of 7 engineers delivering a Angular platform.
+- Wrote automated tests and code reviews for Angular services.
+- Deployed releases and fixed production issues in Webpack.
+
+EDUCATION
+MCA, 2015

@@ -1,0 +1,24 @@
+Rohan Reddy
+Full Stack Developer
+rohan.reddy@example.com
+Total experience: 12 years
+
+SUMMARY
+Full Stack Developer with 12 years of experience in JavaScript, React, Node.js.
+
+SKILLS
+JavaScript, React, Node.js, MongoDB, SQL, Express, AWS, TypeScript
+
+EXPERIENCE
+Full Stack Developer, Kestrel Systems (2020 - Present)
+- Led a team of 5 engineers delivering a Express platform.
+- Migrated a legacy module to TypeScript, working with JavaScript.
+- Built and maintained features using SQL and React.
+
+Full Stack Developer, Tamarind Analytics (2014 - 2020)
+- Migrated a legacy module to TypeScript, working with JavaScript.
+- Deployed releases and fixed production issues in Express.
+- Wrote automated tests and code reviews for Node.js services.
+
+EDUCATION
+B.E. Computer Science, 2014

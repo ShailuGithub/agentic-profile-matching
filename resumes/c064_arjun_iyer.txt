@@ -1,0 +1,24 @@
+Arjun Iyer
+Data Engineer
+arjun.iyer@example.com
+Total experience: 7 years
+
+SUMMARY
+Data Engineer with 7 years of experience in Python, SQL, Spark.
+
+SKILLS
+Python, SQL, Spark, AWS, Snowflake, Airflow, Kafka
+
+EXPERIENCE
+Data Engineer, Saffron Grid (2023 - Present)
+- Reduced page or API response time by 51% by tuning SQL code.
+- Deployed releases and fixed production issues in AWS.
+- Led a team of 8 engineers delivering a Airflow platform.
+
+Data Engineer, Bluefern Labs (2019 - 2023)
+- Deployed releases and fixed production issues in Airflow.
+- Wrote automated tests and code reviews for SQL services.
+- Migrated a legacy module to SQL, working with Snowflake.
+
+EDUCATION
+B.E. Computer Science, 2019

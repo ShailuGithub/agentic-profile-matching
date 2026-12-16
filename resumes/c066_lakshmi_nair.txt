@@ -1,0 +1,24 @@
+Lakshmi Nair
+Mobile Developer
+lakshmi.nair@example.com
+Total experience: 4 years
+
+SUMMARY
+Mobile Developer with 4 years of experience in Flutter, Dart, Firebase.
+
+SKILLS
+Flutter, Dart, Firebase, Kotlin
+
+EXPERIENCE
+Mobile Developer, Saffron Grid (2024 - Present)
+- Built and maintained features using Dart and Dart.
+- Deployed releases and fixed production issues in Firebase.
+- Reduced page or API response time by 38% by tuning Kotlin code.
+
+Mobile Developer, Bluefern Labs (2022 - 2024)
+- Migrated a legacy module to Firebase, working with Flutter.
+- Reduced page or API response time by 40% by tuning Flutter code.
+- Deployed releases and fixed production issues in Kotlin.
+
+EDUCATION
+BCA, 2022

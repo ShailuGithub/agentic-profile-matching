@@ -1,0 +1,24 @@
+Rohan Menon
+Mobile Developer
+rohan.menon@example.com
+Total experience: 5 years
+
+SUMMARY
+Mobile Developer with 5 years of experience in Dart, Android, Swift.
+
+SKILLS
+Dart, Android, Swift
+
+EXPERIENCE
+Mobile Developer, Tamarind Analytics (2024 - Present)
+- Deployed releases and fixed production issues in Dart.
+- Reduced page or API response time by 38% by tuning Android code.
+- Led a team of 5 engineers delivering a Android platform.
+
+Mobile Developer, Harbourlight Digital (2021 - 2024)
+- Reduced page or API response time by 32% by tuning Android code.
+- Wrote automated tests and code reviews for Dart services.
+- Migrated a legacy module to Android, working with Swift.
+
+EDUCATION
+MCA, 2021

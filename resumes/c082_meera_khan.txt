@@ -1,0 +1,24 @@
+Meera Khan
+Mobile Developer
+meera.khan@example.com
+Total experience: 6 years
+
+SUMMARY
+Mobile Developer with 6 years of experience in Flutter, Dart, Swift.
+
+SKILLS
+Flutter, Dart, Swift, Android, Kotlin
+
+EXPERIENCE
+Mobile Developer, Tamarind Analytics (2023 - Present)
+- Migrated a legacy module to Android, working with Android.
+- Led a team of 7 engineers delivering a Flutter platform.
+- Wrote automated tests and code reviews for Swift services.
+
+Mobile Developer, Harbourlight Digital (2020 - 2023)
+- Migrated a legacy module to Android, working with Swift.
+- Built and maintained features using Kotlin and Android.
+- Deployed releases and fixed production issues in Android.
+
+EDUCATION
+MCA, 2020

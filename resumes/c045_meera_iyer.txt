@@ -1,0 +1,24 @@
+Meera Iyer
+Python Developer
+meera.iyer@example.com
+Total experience: 9 years
+
+SUMMARY
+Python Developer with 9 years of experience in SQL, AWS, Docker.
+
+SKILLS
+SQL, AWS, Docker, Django
+
+EXPERIENCE
+Python Developer, Tamarind Analytics (2022 - Present)
+- Reduced page or API response time by 33% by tuning SQL code.
+- Migrated a legacy module to Django, working with Docker.
+- Led a team of 4 engineers delivering a SQL platform.
+
+Python Developer, Harbourlight Digital (2017 - 2022)
+- Wrote automated tests and code reviews for Django services.
+- Led a team of 4 engineers delivering a AWS platform.
+- Built and maintained features using SQL and Django.
+
+EDUCATION
+B.Sc Computer Science, 2017

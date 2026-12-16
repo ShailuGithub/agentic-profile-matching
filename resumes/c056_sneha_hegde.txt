@@ -1,0 +1,24 @@
+Sneha Hegde
+Data Engineer
+sneha.hegde@example.com
+Total experience: 12 years
+
+SUMMARY
+Data Engineer with 12 years of experience in Python, SQL, Spark.
+
+SKILLS
+Python, SQL, Spark, AWS, Snowflake, Kafka, dbt, Hadoop
+
+EXPERIENCE
+Data Engineer, Saffron Grid (2020 - Present)
+- Deployed releases and fixed production issues in Kafka.
+- Migrated a legacy module to SQL, working with Python.
+- Built and maintained features using AWS and Spark.
+
+Data Engineer, Harbourlight Digital (2014 - 2020)
+- Built and maintained features using SQL and Hadoop.
+- Reduced page or API response time by 44% by tuning Spark code.
+- Wrote automated tests and code reviews for Python services.
+
+EDUCATION
+B.E. Computer Science, 2014

@@ -1,0 +1,9 @@
+langgraph
+chromadb
+sentence-transformers
+rank-bm25
+pypdf
+python-docx
+google-genai
+python-dotenv
+pytest

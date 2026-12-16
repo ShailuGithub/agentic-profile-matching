@@ -1,0 +1,24 @@
+Diya Reddy
+Python Developer
+diya.reddy@example.com
+Total experience: 4 years
+
+SUMMARY
+Python Developer with 4 years of experience in Python, SQL, pytest.
+
+SKILLS
+Python, SQL, pytest, Docker, Celery
+
+EXPERIENCE
+Python Developer, Kestrel Systems (2024 - Present)
+- Migrated a legacy module to Docker, working with pytest.
+- Wrote automated tests and code reviews for Python services.
+- Deployed releases and fixed production issues in Docker.
+
+Python Developer, Nimbus Orchard Tech (2022 - 2024)
+- Wrote automated tests and code reviews for Docker services.
+- Built and maintained features using Python and Docker.
+- Reduced page or API response time by 36% by tuning pytest code.
+
+EDUCATION
+B.E. Computer Science, 2022

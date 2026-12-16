@@ -1,0 +1,19 @@
+Nisha Nair
+Data Engineer
+nisha.nair@example.com
+Total experience: 3 years
+
+SUMMARY
+Data Engineer with 3 years of experience in Python, SQL, Spark.
+
+SKILLS
+Python, SQL, Spark, AWS, dbt, Airflow, Kafka
+
+EXPERIENCE
+Data Engineer, Kestrel Systems (2023 - Present)
+- Migrated a legacy module to dbt, working with Airflow.
+- Wrote automated tests and code reviews for Kafka services.
+- Reduced page or API response time by 17% by tuning Airflow code.
+
+EDUCATION
+BCA, 2023

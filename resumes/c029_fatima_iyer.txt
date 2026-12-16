@@ -1,0 +1,18 @@
+Fatima Iyer
+Python Developer
+fatima.iyer@example.com
+Total experience: 2 years
+
+SUMMARY
+Python Developer with 2 years of experience in Python, SQL, Docker.
+
+SKILLS
+Python, SQL, Docker, PostgreSQL
+
+EXPERIENCE
+Python Developer, Tamarind Analytics (2024 - Present)
+- Migrated a legacy module to PostgreSQL, working with Python.
+- Reduced page or API response time by 21% by tuning Python code.
+
+EDUCATION
+BCA, 2024

@@ -1,0 +1,24 @@
+Fatima Khan
+Full Stack Developer
+fatima.khan@example.com
+Total experience: 9 years
+
+SUMMARY
+Full Stack Developer with 9 years of experience in JavaScript, React, Node.js.
+
+SKILLS
+JavaScript, React, Node.js, TypeScript, Java, AWS, SQL
+
+EXPERIENCE
+Full Stack Developer, Tamarind Analytics (2022 - Present)
+- Led a team of 5 engineers delivering a Java platform.
+- Reduced page or API response time by 34% by tuning JavaScript code.
+- Wrote automated tests and code reviews for TypeScript services.
+
+Full Stack Developer, Nimbus Orchard Tech (2017 - 2022)
+- Wrote automated tests and code reviews for SQL services.
+- Led a team of 6 engineers delivering a React platform.
+- Deployed releases and fixed production issues in React.
+
+EDUCATION
+B.Tech Information Technology, 2017

@@ -1,0 +1,24 @@
+Pooja Rao
+Mobile Developer
+pooja.rao@example.com
+Total experience: 7 years
+
+SUMMARY
+Mobile Developer with 7 years of experience in Dart, React Native, Android.
+
+SKILLS
+Dart, React Native, Android, Firebase, REST APIs, Kotlin
+
+EXPERIENCE
+Mobile Developer, Kestrel Systems (2023 - Present)
+- Reduced page or API response time by 28% by tuning Kotlin code.
+- Built and maintained features using Firebase and Firebase.
+- Migrated a legacy module to Android, working with Android.
+
+Mobile Developer, Harbourlight Digital (2019 - 2023)
+- Built and maintained features using REST APIs and Dart.
+- Reduced page or API response time by 57% by tuning Android code.
+- Migrated a legacy module to Firebase, working with REST APIs.
+
+EDUCATION
+BCA, 2019

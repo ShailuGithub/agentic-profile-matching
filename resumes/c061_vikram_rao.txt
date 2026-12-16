@@ -1,0 +1,24 @@
+Vikram Rao
+Python Developer
+vikram.rao@example.com
+Total experience: 7 years
+
+SUMMARY
+Python Developer with 7 years of experience in SQL, Docker, Celery.
+
+SKILLS
+SQL, Docker, Celery, FastAPI, Flask, pytest
+
+EXPERIENCE
+Python Developer, Tamarind Analytics (2023 - Present)
+- Built and maintained features using FastAPI and Flask.
+- Migrated a legacy module to FastAPI, working with Docker.
+- Wrote automated tests and code reviews for Celery services.
+
+Python Developer, Quillstone Software (2019 - 2023)
+- Built and maintained features using SQL and Celery.
+- Migrated a legacy module to Flask, working with Flask.
+- Reduced page or API response time by 52% by tuning SQL code.
+
+EDUCATION
+B.Tech Information Technology, 2019

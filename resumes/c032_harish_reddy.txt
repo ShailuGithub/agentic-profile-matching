@@ -1,0 +1,19 @@
+Harish Reddy
+Data Engineer
+harish.reddy@example.com
+Total experience: 3 years
+
+SUMMARY
+Data Engineer with 3 years of experience in Python, SQL, Spark.
+
+SKILLS
+Python, SQL, Spark, Airflow, Hadoop, Kafka, AWS
+
+EXPERIENCE
+Data Engineer, Tamarind Analytics (2023 - Present)
+- Wrote automated tests and code reviews for Spark services.
+- Built and maintained features using AWS and Python.
+- Deployed releases and fixed production issues in Kafka.
+
+EDUCATION
+BCA, 2023

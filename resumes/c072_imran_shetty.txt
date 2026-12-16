@@ -1,0 +1,24 @@
+Imran Shetty
+Data Engineer
+imran.shetty@example.com
+Total experience: 8 years
+
+SUMMARY
+Data Engineer with 8 years of experience in Python, SQL, Spark.
+
+SKILLS
+Python, SQL, Spark, AWS, Kafka, Snowflake
+
+EXPERIENCE
+Data Engineer, Nimbus Orchard Tech (2022 - Present)
+- Led a team of 5 engineers delivering a Kafka platform.
+- Deployed releases and fixed production issues in AWS.
+- Wrote automated tests and code reviews for Kafka services.
+
+Data Engineer, Harbourlight Digital (2018 - 2022)
+- Deployed releases and fixed production issues in AWS.
+- Migrated a legacy module to AWS, working with Spark.
+- Built and maintained features using AWS and Snowflake.
+
+EDUCATION
+BCA, 2018

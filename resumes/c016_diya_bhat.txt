@@ -1,0 +1,24 @@
+Diya Bhat
+Data Engineer
+diya.bhat@example.com
+Total experience: 6 years
+
+SUMMARY
+Data Engineer with 6 years of experience in Python, dbt, Kafka.
+
+SKILLS
+Python, dbt, Kafka
+
+EXPERIENCE
+Data Engineer, Tamarind Analytics (2023 - Present)
+- Led a team of 3 engineers delivering a Kafka platform.
+- Wrote automated tests and code reviews for Kafka services.
+- Deployed releases and fixed production issues in Python.
+
+Data Engineer, Harbourlight Digital (2020 - 2023)
+- Reduced page or API response time by 50% by tuning Kafka code.
+- Migrated a legacy module to Kafka, working with Python.
+- Built and maintained features using Kafka and dbt.
+
+EDUCATION
+MCA, 2020

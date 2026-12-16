@@ -1,0 +1,24 @@
+Aarav Reddy
+DevOps Engineer
+aarav.reddy@example.com
+Total experience: 5 years
+
+SUMMARY
+DevOps Engineer with 5 years of experience in Docker, Kubernetes, Linux.
+
+SKILLS
+Docker, Kubernetes, Linux, Terraform, Prometheus, AWS, Jenkins, Azure
+
+EXPERIENCE
+DevOps Engineer, Cobalt Meadow Solutions (2024 - Present)
+- Wrote automated tests and code reviews for Terraform services.
+- Led a team of 2 engineers delivering a AWS platform.
+- Built and maintained features using Kubernetes and Azure.
+
+DevOps Engineer, Cobalt Meadow Solutions (2021 - 2024)
+- Reduced page or API response time by 43% by tuning AWS code.
+- Deployed releases and fixed production issues in Jenkins.
+- Wrote automated tests and code reviews for Linux services.
+
+EDUCATION
+B.Sc Computer Science, 2021

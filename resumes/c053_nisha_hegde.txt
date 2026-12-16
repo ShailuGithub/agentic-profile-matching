@@ -1,0 +1,24 @@
+Nisha Hegde
+Python Developer
+nisha.hegde@example.com
+Total experience: 11 years
+
+SUMMARY
+Python Developer with 11 years of experience in Python, SQL, FastAPI.
+
+SKILLS
+Python, SQL, FastAPI, pytest
+
+EXPERIENCE
+Python Developer, Saffron Grid (2021 - Present)
+- Wrote automated tests and code reviews for pytest services.
+- Reduced page or API response time by 15% by tuning FastAPI code.
+- Built and maintained features using Python and FastAPI.
+
+Python Developer, Harbourlight Digital (2015 - 2021)
+- Reduced page or API response time by 22% by tuning FastAPI code.
+- Migrated a legacy module to SQL, working with pytest.
+- Wrote automated tests and code reviews for SQL services.
+
+EDUCATION
+B.Sc Computer Science, 2015

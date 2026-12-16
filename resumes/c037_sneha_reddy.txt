@@ -1,0 +1,19 @@
+Sneha Reddy
+Python Developer
+sneha.reddy@example.com
+Total experience: 1 years
+
+SUMMARY
+Python Developer with 1 years of experience in Python, SQL, Docker.
+
+SKILLS
+Python, SQL, Docker, AWS, FastAPI, Django
+
+EXPERIENCE
+Python Developer, Cobalt Meadow Solutions (2025 - Present)
+- Built and maintained features using FastAPI and Docker.
+- Migrated a legacy module to Django, working with Docker.
+- Reduced page or API response time by 26% by tuning Python code.
+
+EDUCATION
+B.Sc Computer Science, 2025

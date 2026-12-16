@@ -1,0 +1,8 @@
+Senior Frontend Developer
+
+We are hiring a frontend developer with at least 3 years of experience.
+
+Must have: React, JavaScript, TypeScript.
+Nice to have: Redux, Next.js, Jest.
+
+You will build and maintain our customer dashboard and work closely with backend engineers.

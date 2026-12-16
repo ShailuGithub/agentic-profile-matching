@@ -1,0 +1,24 @@
+Maria Shetty
+Java Backend Developer
+maria.shetty@example.com
+Total experience: 6 years
+
+SUMMARY
+Java Backend Developer with 6 years of experience in Java, Spring Boot, SQL.
+
+SKILLS
+Java, Spring Boot, SQL, Kafka, Docker, PostgreSQL, AWS, Hibernate
+
+EXPERIENCE
+Java Backend Developer, Cobalt Meadow Solutions (2023 - Present)
+- Migrated a legacy module to PostgreSQL, working with Kafka.
+- Deployed releases and fixed production issues in Hibernate.
+- Built and maintained features using Spring Boot and Java.
+
+Java Backend Developer, Saffron Grid (2020 - 2023)
+- Reduced page or API response time by 25% by tuning PostgreSQL code.
+- Deployed releases and fixed production issues in Hibernate.
+- Led a team of 6 engineers delivering a Java platform.
+
+EDUCATION
+BCA, 2020

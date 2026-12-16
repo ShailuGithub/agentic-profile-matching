@@ -1,0 +1,19 @@
+Pooja Gupta
+Mobile Developer
+pooja.gupta@example.com
+Total experience: 2 years
+
+SUMMARY
+Mobile Developer with 2 years of experience in Flutter, Dart, Kotlin.
+
+SKILLS
+Flutter, Dart, Kotlin, REST APIs, React Native
+
+EXPERIENCE
+Mobile Developer, Nimbus Orchard Tech (2024 - Present)
+- Reduced page or API response time by 44% by tuning Flutter code.
+- Deployed releases and fixed production issues in REST APIs.
+- Built and maintained features using Dart and Dart.
+
+EDUCATION
+MCA, 2024

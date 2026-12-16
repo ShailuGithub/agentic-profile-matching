@@ -1,0 +1,24 @@
+Joseph Nair
+Full Stack Developer
+joseph.nair@example.com
+Total experience: 6 years
+
+SUMMARY
+Full Stack Developer with 6 years of experience in JavaScript, Node.js, SQL.
+
+SKILLS
+JavaScript, Node.js, SQL, AWS, MongoDB, Express, TypeScript
+
+EXPERIENCE
+Full Stack Developer, Nimbus Orchard Tech (2023 - Present)
+- Migrated a legacy module to Node.js, working with TypeScript.
+- Reduced page or API response time by 16% by tuning TypeScript code.
+- Built and maintained features using MongoDB and MongoDB.
+
+Full Stack Developer, Nimbus Orchard Tech (2020 - 2023)
+- Migrated a legacy module to SQL, working with AWS.
+- Built and maintained features using AWS and MongoDB.
+- Deployed releases and fixed production issues in TypeScript.
+
+EDUCATION
+MCA, 2020

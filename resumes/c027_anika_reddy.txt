@@ -1,0 +1,24 @@
+Anika Reddy
+Frontend Developer
+anika.reddy@example.com
+Total experience: 9 years
+
+SUMMARY
+Frontend Developer with 9 years of experience in React, JavaScript, TypeScript.
+
+SKILLS
+React, JavaScript, TypeScript, Angular, Next.js, Vue, CSS
+
+EXPERIENCE
+Frontend Developer, Cobalt Meadow Solutions (2022 - Present)
+- Reduced page or API response time by 26% by tuning JavaScript code.
+- Migrated a legacy module to Vue, working with CSS.
+- Wrote automated tests and code reviews for JavaScript services.
+
+Frontend Developer, Saffron Grid (2017 - 2022)
+- Led a team of 3 engineers delivering a Next.js platform.
+- Reduced page or API response time by 34% by tuning Next.js code.
+- Wrote automated tests and code reviews for CSS services.
+
+EDUCATION
+B.Tech Information Technology, 2017

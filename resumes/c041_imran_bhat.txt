@@ -1,0 +1,18 @@
+Imran Bhat
+DevOps Engineer
+imran.bhat@example.com
+Total experience: 1 years
+
+SUMMARY
+DevOps Engineer with 1 years of experience in Docker, Kubernetes, Linux.
+
+SKILLS
+Docker, Kubernetes, Linux, Azure, AWS, Prometheus
+
+EXPERIENCE
+DevOps Engineer, Tamarind Analytics (2025 - Present)
+- Deployed releases and fixed production issues in Prometheus.
+- Built and maintained features using AWS and Kubernetes.
+
+EDUCATION
+B.Sc Computer Science, 2025

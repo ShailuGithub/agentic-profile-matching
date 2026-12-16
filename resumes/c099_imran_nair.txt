@@ -1,0 +1,24 @@
+Imran Nair
+Frontend Developer
+imran.nair@example.com
+Total experience: 9 years
+
+SUMMARY
+Frontend Developer with 9 years of experience in React, JavaScript, TypeScript.
+
+SKILLS
+React, JavaScript, TypeScript, GraphQL, Jest
+
+EXPERIENCE
+Frontend Developer, Cobalt Meadow Solutions (2022 - Present)
+- Built and maintained features using GraphQL and JavaScript.
+- Deployed releases and fixed production issues in React.
+- Reduced page or API response time by 51% by tuning React code.
+
+Frontend Developer, Quillstone Software (2017 - 2022)
+- Wrote automated tests and code reviews for GraphQL services.
+- Built and maintained features using JavaScript and TypeScript.
+- Deployed releases and fixed production issues in React.
+
+EDUCATION
+MCA, 2017

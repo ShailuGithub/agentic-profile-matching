@@ -1,0 +1,19 @@
+Kiran Rao
+Java Backend Developer
+kiran.rao@example.com
+Total experience: 2 years
+
+SUMMARY
+Java Backend Developer with 2 years of experience in Spring Boot, SQL, JUnit.
+
+SKILLS
+Spring Boot, SQL, JUnit, Redis, PostgreSQL, Kafka, Docker
+
+EXPERIENCE
+Java Backend Developer, Bluefern Labs (2024 - Present)
+- Deployed releases and fixed production issues in SQL.
+- Wrote automated tests and code reviews for JUnit services.
+- Migrated a legacy module to Spring Boot, working with Kafka.
+
+EDUCATION
+BCA, 2024

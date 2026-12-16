@@ -1,0 +1,23 @@
+Vikram Shetty
+Frontend Developer
+vikram.shetty@example.com
+Total experience: 4 years
+
+SUMMARY
+Frontend Developer with 4 years of experience in React, JavaScript, TypeScript.
+
+SKILLS
+React, JavaScript, TypeScript, Jest, Webpack, Next.js, Vue
+
+EXPERIENCE
+Frontend Developer, Quillstone Software (2024 - Present)
+- Reduced page or API response time by 32% by tuning Webpack code.
+- Migrated a legacy module to React, working with Webpack.
+
+Frontend Developer, Nimbus Orchard Tech (2022 - 2024)
+- Built and maintained features using Next.js and JavaScript.
+- Migrated a legacy module to Jest, working with TypeScript.
+- Reduced page or API response time by 23% by tuning React code.
+
+EDUCATION
+B.Tech Information Technology, 2022

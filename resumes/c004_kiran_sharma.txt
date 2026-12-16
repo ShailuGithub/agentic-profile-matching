@@ -1,0 +1,18 @@
+Kiran Sharma
+Java Backend Developer
+kiran.sharma@example.com
+Total experience: 3 years
+
+SUMMARY
+Java Backend Developer with 3 years of experience in Java, Spring Boot, SQL.
+
+SKILLS
+Java, Spring Boot, SQL, PostgreSQL, Redis, AWS
+
+EXPERIENCE
+Java Backend Developer, Nimbus Orchard Tech (2023 - Present)
+- Migrated a legacy module to PostgreSQL, working with Java.
+- Built and maintained features using Java and AWS.
+
+EDUCATION
+B.E. Computer Science, 2023

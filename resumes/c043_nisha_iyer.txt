@@ -1,0 +1,18 @@
+Nisha Iyer
+Frontend Developer
+nisha.iyer@example.com
+Total experience: 2 years
+
+SUMMARY
+Frontend Developer with 2 years of experience in React, JavaScript, TypeScript.
+
+SKILLS
+React, JavaScript, TypeScript, CSS, Angular, GraphQL, Redux
+
+EXPERIENCE
+Frontend Developer, Nimbus Orchard Tech (2024 - Present)
+- Migrated a legacy module to TypeScript, working with Redux.
+- Reduced page or API response time by 37% by tuning GraphQL code.
+
+EDUCATION
+MCA, 2024

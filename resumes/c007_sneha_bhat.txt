@@ -1,0 +1,24 @@
+Sneha Bhat
+Full Stack Developer
+sneha.bhat@example.com
+Total experience: 5 years
+
+SUMMARY
+Full Stack Developer with 5 years of experience in JavaScript, React, Node.js.
+
+SKILLS
+JavaScript, React, Node.js, AWS, SQL
+
+EXPERIENCE
+Full Stack Developer, Harbourlight Digital (2024 - Present)
+- Deployed releases and fixed production issues in React.
+- Led a team of 5 engineers delivering a AWS platform.
+- Wrote automated tests and code reviews for SQL services.
+
+Full Stack Developer, Tamarind Analytics (2021 - 2024)
+- Built and maintained features using JavaScript and SQL.
+- Wrote automated tests and code reviews for JavaScript services.
+- Led a team of 8 engineers delivering a Node.js platform.
+
+EDUCATION
+BCA, 2021

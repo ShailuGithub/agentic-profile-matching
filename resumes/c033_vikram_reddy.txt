@@ -1,0 +1,24 @@
+Vikram Reddy
+DevOps Engineer
+vikram.reddy@example.com
+Total experience: 11 years
+
+SUMMARY
+DevOps Engineer with 11 years of experience in Docker, Kubernetes, Linux.
+
+SKILLS
+Docker, Kubernetes, Linux, Ansible, Azure, AWS, Terraform
+
+EXPERIENCE
+DevOps Engineer, Nimbus Orchard Tech (2021 - Present)
+- Built and maintained features using Terraform and AWS.
+- Led a team of 7 engineers delivering a Terraform platform.
+- Migrated a legacy module to Ansible, working with AWS.
+
+DevOps Engineer, Harbourlight Digital (2015 - 2021)
+- Built and maintained features using Linux and Kubernetes.
+- Wrote automated tests and code reviews for Kubernetes services.
+- Deployed releases and fixed production issues in Ansible.
+
+EDUCATION
+B.E. Computer Science, 2015

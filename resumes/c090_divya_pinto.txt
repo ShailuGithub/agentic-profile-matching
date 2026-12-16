@@ -1,0 +1,19 @@
+Divya Pinto
+Mobile Developer
+divya.pinto@example.com
+Total experience: 1 years
+
+SUMMARY
+Mobile Developer with 1 years of experience in Flutter, Dart, Swift.
+
+SKILLS
+Flutter, Dart, Swift, REST APIs, React Native
+
+EXPERIENCE
+Mobile Developer, Nimbus Orchard Tech (2025 - Present)
+- Deployed releases and fixed production issues in Dart.
+- Wrote automated tests and code reviews for Flutter services.
+- Reduced page or API response time by 57% by tuning Flutter code.
+
+EDUCATION
+B.E. Computer Science, 2025

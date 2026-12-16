@@ -1,0 +1,19 @@
+Anika Sharma
+DevOps Engineer
+anika.sharma@example.com
+Total experience: 2 years
+
+SUMMARY
+DevOps Engineer with 2 years of experience in Docker, Kubernetes, Linux.
+
+SKILLS
+Docker, Kubernetes, Linux, Terraform, Azure, Prometheus
+
+EXPERIENCE
+DevOps Engineer, Kestrel Systems (2024 - Present)
+- Deployed releases and fixed production issues in Docker.
+- Migrated a legacy module to Azure, working with Kubernetes.
+- Reduced page or API response time by 52% by tuning Linux code.
+
+EDUCATION
+MCA, 2024

@@ -1,0 +1,23 @@
+Aarav Menon
+Frontend Developer
+aarav.menon@example.com
+Total experience: 4 years
+
+SUMMARY
+Frontend Developer with 4 years of experience in React, JavaScript, TypeScript.
+
+SKILLS
+React, JavaScript, TypeScript, GraphQL, Next.js, Jest
+
+EXPERIENCE
+Frontend Developer, Harbourlight Digital (2024 - Present)
+- Migrated a legacy module to GraphQL, working with React.
+- Built and maintained features using Jest and Next.js.
+
+Frontend Developer, Bluefern Labs (2022 - 2024)
+- Built and maintained features using Next.js and React.
+- Reduced page or API response time by 23% by tuning TypeScript code.
+- Wrote automated tests and code reviews for TypeScript services.
+
+EDUCATION
+B.Tech Information Technology, 2022

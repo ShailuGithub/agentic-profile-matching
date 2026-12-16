@@ -1,0 +1,24 @@
+Harish Shetty
+Full Stack Developer
+harish.shetty@example.com
+Total experience: 9 years
+
+SUMMARY
+Full Stack Developer with 9 years of experience in JavaScript, React, Node.js.
+
+SKILLS
+JavaScript, React, Node.js, SQL, Java, Docker, AWS
+
+EXPERIENCE
+Full Stack Developer, Quillstone Software (2022 - Present)
+- Led a team of 8 engineers delivering a Docker platform.
+- Reduced page or API response time by 22% by tuning Node.js code.
+- Wrote automated tests and code reviews for Node.js services.
+
+Full Stack Developer, Quillstone Software (2017 - 2022)
+- Reduced page or API response time by 53% by tuning SQL code.
+- Wrote automated tests and code reviews for SQL services.
+- Deployed releases and fixed production issues in Java.
+
+EDUCATION
+BCA, 2017

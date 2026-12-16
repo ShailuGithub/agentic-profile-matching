@@ -1,0 +1,24 @@
+Divya Nair
+DevOps Engineer
+divya.nair@example.com
+Total experience: 11 years
+
+SUMMARY
+DevOps Engineer with 11 years of experience in Docker, Kubernetes, Linux.
+
+SKILLS
+Docker, Kubernetes, Linux, Azure, Python, Prometheus, Jenkins
+
+EXPERIENCE
+DevOps Engineer, Nimbus Orchard Tech (2021 - Present)
+- Built and maintained features using Azure and Kubernetes.
+- Wrote automated tests and code reviews for Kubernetes services.
+- Led a team of 7 engineers delivering a Python platform.
+
+DevOps Engineer, Harbourlight Digital (2015 - 2021)
+- Migrated a legacy module to Prometheus, working with Azure.
+- Reduced page or API response time by 44% by tuning Linux code.
+- Led a team of 7 engineers delivering a Linux platform.
+
+EDUCATION
+B.Sc Computer Science, 2015

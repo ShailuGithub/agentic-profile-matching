@@ -1,0 +1,24 @@
+Lakshmi Hegde
+Frontend Developer
+lakshmi.hegde@example.com
+Total experience: 10 years
+
+SUMMARY
+Frontend Developer with 10 years of experience in React, JavaScript, Jest.
+
+SKILLS
+React, JavaScript, Jest, Vue, GraphQL, Webpack
+
+EXPERIENCE
+Frontend Developer, Cobalt Meadow Solutions (2021 - Present)
+- Wrote automated tests and code reviews for Jest services.
+- Migrated a legacy module to GraphQL, working with Vue.
+- Deployed releases and fixed production issues in Webpack.
+
+Frontend Developer, Nimbus Orchard Tech (2016 - 2021)
+- Reduced page or API response time by 45% by tuning Jest code.
+- Wrote automated tests and code reviews for Vue services.
+- Built and maintained features using Webpack and JavaScript.
+
+EDUCATION
+B.Sc Computer Science, 2016

@@ -1,0 +1,19 @@
+Rahul Gupta
+Data Engineer
+rahul.gupta@example.com
+Total experience: 1 years
+
+SUMMARY
+Data Engineer with 1 years of experience in Python, SQL, Spark.
+
+SKILLS
+Python, SQL, Spark, dbt, AWS
+
+EXPERIENCE
+Data Engineer, Tamarind Analytics (2025 - Present)
+- Migrated a legacy module to SQL, working with dbt.
+- Reduced page or API response time by 25% by tuning AWS code.
+- Built and maintained features using Spark and Spark.
+
+EDUCATION
+B.Sc Computer Science, 2025

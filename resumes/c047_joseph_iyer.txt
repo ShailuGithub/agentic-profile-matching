@@ -1,0 +1,24 @@
+Joseph Iyer
+Full Stack Developer
+joseph.iyer@example.com
+Total experience: 12 years
+
+SUMMARY
+Full Stack Developer with 12 years of experience in JavaScript, React, Node.js.
+
+SKILLS
+JavaScript, React, Node.js, Docker, MongoDB, AWS, Java
+
+EXPERIENCE
+Full Stack Developer, Bluefern Labs (2020 - Present)
+- Wrote automated tests and code reviews for MongoDB services.
+- Migrated a legacy module to MongoDB, working with MongoDB.
+- Led a team of 8 engineers delivering a MongoDB platform.
+
+Full Stack Developer, Quillstone Software (2014 - 2020)
+- Led a team of 8 engineers delivering a Docker platform.
+- Deployed releases and fixed production issues in Java.
+- Built and maintained features using JavaScript and MongoDB.
+
+EDUCATION
+B.E. Computer Science, 2014

@@ -1,0 +1,18 @@
+Maria Sharma
+Data Engineer
+maria.sharma@example.com
+Total experience: 3 years
+
+SUMMARY
+Data Engineer with 3 years of experience in Python, SQL, Spark.
+
+SKILLS
+Python, SQL, Spark, dbt, AWS, Snowflake, Airflow, Kafka
+
+EXPERIENCE
+Data Engineer, Nimbus Orchard Tech (2023 - Present)
+- Deployed releases and fixed production issues in AWS.
+- Migrated a legacy module to dbt, working with Spark.
+
+EDUCATION
+B.E. Computer Science, 2023

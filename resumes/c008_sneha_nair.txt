@@ -1,0 +1,24 @@
+Sneha Nair
+Data Engineer
+sneha.nair@example.com
+Total experience: 11 years
+
+SUMMARY
+Data Engineer with 11 years of experience in Python, SQL, Spark.
+
+SKILLS
+Python, SQL, Spark, Airflow, Snowflake, AWS, Hadoop
+
+EXPERIENCE
+Data Engineer, Saffron Grid (2021 - Present)
+- Deployed releases and fixed production issues in Hadoop.
+- Reduced page or API response time by 55% by tuning Hadoop code.
+- Led a team of 4 engineers delivering a AWS platform.
+
+Data Engineer, Harbourlight Digital (2015 - 2021)
+- Built and maintained features using AWS and SQL.
+- Migrated a legacy module to Spark, working with AWS.
+- Led a team of 4 engineers delivering a SQL platform.
+
+EDUCATION
+BCA, 2015

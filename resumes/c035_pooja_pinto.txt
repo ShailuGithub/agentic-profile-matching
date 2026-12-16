@@ -1,0 +1,24 @@
+Pooja Pinto
+Frontend Developer
+pooja.pinto@example.com
+Total experience: 12 years
+
+SUMMARY
+Frontend Developer with 12 years of experience in React, JavaScript, TypeScript.
+
+SKILLS
+React, JavaScript, TypeScript, Webpack, Angular, Redux, Vue, GraphQL
+
+EXPERIENCE
+Frontend Developer, Tamarind Analytics (2020 - Present)
+- Built and maintained features using Angular and Angular.
+- Deployed releases and fixed production issues in TypeScript.
+- Led a team of 7 engineers delivering a Redux platform.
+
+Frontend Developer, Saffron Grid (2014 - 2020)
+- Migrated a legacy module to React, working with JavaScript.
+- Wrote automated tests and code reviews for Vue services.
+- Led a team of 8 engineers delivering a TypeScript platform.
+
+EDUCATION
+B.E. Computer Science, 2014

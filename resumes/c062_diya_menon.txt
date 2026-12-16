@@ -1,0 +1,24 @@
+Diya Menon
+.NET Developer
+diya.menon@example.com
+Total experience: 7 years
+
+SUMMARY
+.NET Developer with 7 years of experience in C#, ASP.NET, SQL Server.
+
+SKILLS
+C#, ASP.NET, SQL Server, Docker, Entity Framework, Azure
+
+EXPERIENCE
+.NET Developer, Cobalt Meadow Solutions (2023 - Present)
+- Reduced page or API response time by 27% by tuning C# code.
+- Led a team of 3 engineers delivering a C# platform.
+- Migrated a legacy module to Azure, working with Entity Framework.
+
+.NET Developer, Kestrel Systems (2019 - 2023)
+- Reduced page or API response time by 44% by tuning SQL Server code.
+- Migrated a legacy module to Azure, working with SQL Server.
+- Led a team of 5 engineers delivering a SQL Server platform.
+
+EDUCATION
+B.Tech Information Technology, 2019

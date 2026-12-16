@@ -1,0 +1,24 @@
+Nisha Bhat
+Frontend Developer
+nisha.bhat@example.com
+Total experience: 12 years
+
+SUMMARY
+Frontend Developer with 12 years of experience in React, JavaScript, TypeScript.
+
+SKILLS
+React, JavaScript, TypeScript, GraphQL, Redux, Webpack
+
+EXPERIENCE
+Frontend Developer, Nimbus Orchard Tech (2020 - Present)
+- Migrated a legacy module to Redux, working with GraphQL.
+- Deployed releases and fixed production issues in React.
+- Reduced page or API response time by 22% by tuning GraphQL code.
+
+Frontend Developer, Harbourlight Digital (2014 - 2020)
+- Wrote automated tests and code reviews for GraphQL services.
+- Deployed releases and fixed production issues in TypeScript.
+- Built and maintained features using TypeScript and React.
+
+EDUCATION
+B.E. Computer Science, 2014

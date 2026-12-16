@@ -1,0 +1,24 @@
+Aarav Shetty
+.NET Developer
+aarav.shetty@example.com
+Total experience: 10 years
+
+SUMMARY
+.NET Developer with 10 years of experience in C#, ASP.NET, SQL Server.
+
+SKILLS
+C#, ASP.NET, SQL Server, Entity Framework, Angular, Web API
+
+EXPERIENCE
+.NET Developer, Nimbus Orchard Tech (2021 - Present)
+- Built and maintained features using Web API and Entity Framework.
+- Led a team of 3 engineers delivering a SQL Server platform.
+- Migrated a legacy module to C#, working with ASP.NET.
+
+.NET Developer, Nimbus Orchard Tech (2016 - 2021)
+- Deployed releases and fixed production issues in SQL Server.
+- Wrote automated tests and code reviews for Web API services.
+- Built and maintained features using SQL Server and SQL Server.
+
+EDUCATION
+MCA, 2016

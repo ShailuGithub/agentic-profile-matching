@@ -1,0 +1,24 @@
+Aarav Pinto
+Python Developer
+aarav.pinto@example.com
+Total experience: 6 years
+
+SUMMARY
+Python Developer with 6 years of experience in Python, SQL, Flask.
+
+SKILLS
+Python, SQL, Flask, PostgreSQL, Docker
+
+EXPERIENCE
+Python Developer, Kestrel Systems (2023 - Present)
+- Wrote automated tests and code reviews for Docker services.
+- Led a team of 4 engineers delivering a Flask platform.
+- Migrated a legacy module to PostgreSQL, working with Docker.
+
+Python Developer, Bluefern Labs (2020 - 2023)
+- Reduced page or API response time by 21% by tuning Python code.
+- Led a team of 7 engineers delivering a Python platform.
+- Deployed releases and fixed production issues in Python.
+
+EDUCATION
+MCA, 2020

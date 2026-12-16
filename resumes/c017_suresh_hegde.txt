@@ -1,0 +1,24 @@
+Suresh Hegde
+DevOps Engineer
+suresh.hegde@example.com
+Total experience: 12 years
+
+SUMMARY
+DevOps Engineer with 12 years of experience in Docker, Kubernetes, Linux.
+
+SKILLS
+Docker, Kubernetes, Linux, Jenkins, Azure, Prometheus, Python, Terraform
+
+EXPERIENCE
+DevOps Engineer, Cobalt Meadow Solutions (2020 - Present)
+- Built and maintained features using Linux and Terraform.
+- Migrated a legacy module to Kubernetes, working with Prometheus.
+- Reduced page or API response time by 51% by tuning Kubernetes code.
+
+DevOps Engineer, Cobalt Meadow Solutions (2014 - 2020)
+- Migrated a legacy module to Azure, working with Docker.
+- Deployed releases and fixed production issues in Prometheus.
+- Built and maintained features using Linux and Linux.
+
+EDUCATION
+B.E. Computer Science, 2014

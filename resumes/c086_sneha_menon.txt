@@ -1,0 +1,24 @@
+Sneha Menon
+.NET Developer
+sneha.menon@example.com
+Total experience: 4 years
+
+SUMMARY
+.NET Developer with 4 years of experience in C#, ASP.NET, SQL Server.
+
+SKILLS
+C#, ASP.NET, SQL Server, Web API, Docker
+
+EXPERIENCE
+.NET Developer, Saffron Grid (2024 - Present)
+- Deployed releases and fixed production issues in Docker.
+- Reduced page or API response time by 37% by tuning ASP.NET code.
+- Built and maintained features using ASP.NET and ASP.NET.
+
+.NET Developer, Kestrel Systems (2022 - 2024)
+- Reduced page or API response time by 52% by tuning ASP.NET code.
+- Built and maintained features using Web API and SQL Server.
+- Migrated a legacy module to ASP.NET, working with ASP.NET.
+
+EDUCATION
+BCA, 2022

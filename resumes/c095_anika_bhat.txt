@@ -1,0 +1,24 @@
+Anika Bhat
+Full Stack Developer
+anika.bhat@example.com
+Total experience: 11 years
+
+SUMMARY
+Full Stack Developer with 11 years of experience in JavaScript, Node.js, SQL.
+
+SKILLS
+JavaScript, Node.js, SQL, AWS
+
+EXPERIENCE
+Full Stack Developer, Kestrel Systems (2021 - Present)
+- Built and maintained features using AWS and AWS.
+- Reduced page or API response time by 17% by tuning SQL code.
+- Migrated a legacy module to AWS, working with SQL.
+
+Full Stack Developer, Tamarind Analytics (2015 - 2021)
+- Migrated a legacy module to AWS, working with JavaScript.
+- Built and maintained features using JavaScript and AWS.
+- Reduced page or API response time by 31% by tuning Node.js code.
+
+EDUCATION
+B.Tech Information Technology, 2015

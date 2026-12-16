@@ -1,0 +1,6 @@
+Java Backend Engineer
+
+Minimum 5 years of experience building backend services.
+
+Required: Java, Spring Boot, SQL.
+Good to have: Kafka, Docker, AWS.

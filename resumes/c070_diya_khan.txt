@@ -1,0 +1,24 @@
+Diya Khan
+.NET Developer
+diya.khan@example.com
+Total experience: 5 years
+
+SUMMARY
+.NET Developer with 5 years of experience in C#, ASP.NET, SQL Server.
+
+SKILLS
+C#, ASP.NET, SQL Server, Web API, Azure
+
+EXPERIENCE
+.NET Developer, Cobalt Meadow Solutions (2024 - Present)
+- Built and maintained features using Web API and C#.
+- Migrated a legacy module to Web API, working with C#.
+- Led a team of 7 engineers delivering a Azure platform.
+
+.NET Developer, Kestrel Systems (2021 - 2024)
+- Reduced page or API response time by 46% by tuning SQL Server code.
+- Deployed releases and fixed production issues in ASP.NET.
+- Led a team of 8 engineers delivering a Web API platform.
+
+EDUCATION
+MCA, 2021

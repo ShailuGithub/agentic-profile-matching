@@ -1,0 +1,24 @@
+Nisha Menon
+Frontend Developer
+nisha.menon@example.com
+Total experience: 4 years
+
+SUMMARY
+Frontend Developer with 4 years of experience in React, JavaScript, TypeScript.
+
+SKILLS
+React, JavaScript, TypeScript, Angular, Webpack, CSS, Next.js, Redux
+
+EXPERIENCE
+Frontend Developer, Harbourlight Digital (2024 - Present)
+- Built and maintained features using CSS and JavaScript.
+- Wrote automated tests and code reviews for Angular services.
+- Migrated a legacy module to Redux, working with Webpack.
+
+Frontend Developer, Cobalt Meadow Solutions (2022 - 2024)
+- Migrated a legacy module to TypeScript, working with CSS.
+- Deployed releases and fixed production issues in Next.js.
+- Built and maintained features using TypeScript and Angular.
+
+EDUCATION
+B.Sc Computer Science, 2022

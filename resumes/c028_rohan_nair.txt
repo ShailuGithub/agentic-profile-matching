@@ -1,0 +1,24 @@
+Rohan Nair
+Java Backend Developer
+rohan.nair@example.com
+Total experience: 5 years
+
+SUMMARY
+Java Backend Developer with 5 years of experience in Java, Spring Boot, SQL.
+
+SKILLS
+Java, Spring Boot, SQL, Redis, JUnit, Microservices, AWS, Docker
+
+EXPERIENCE
+Java Backend Developer, Kestrel Systems (2024 - Present)
+- Led a team of 3 engineers delivering a SQL platform.
+- Wrote automated tests and code reviews for JUnit services.
+- Migrated a legacy module to Microservices, working with Spring Boot.
+
+Java Backend Developer, Bluefern Labs (2021 - 2024)
+- Led a team of 3 engineers delivering a JUnit platform.
+- Built and maintained features using AWS and Spring Boot.
+- Reduced page or API response time by 16% by tuning Docker code.
+
+EDUCATION
+B.Tech Information Technology, 2021

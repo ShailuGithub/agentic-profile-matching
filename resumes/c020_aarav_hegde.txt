@@ -1,0 +1,19 @@
+Aarav Hegde
+Java Backend Developer
+aarav.hegde@example.com
+Total experience: 2 years
+
+SUMMARY
+Java Backend Developer with 2 years of experience in Java, Spring Boot, SQL.
+
+SKILLS
+Java, Spring Boot, SQL, Kafka, Microservices, Redis, PostgreSQL, JUnit
+
+EXPERIENCE
+Java Backend Developer, Kestrel Systems (2024 - Present)
+- Deployed releases and fixed production issues in PostgreSQL.
+- Wrote automated tests and code reviews for Kafka services.
+- Reduced page or API response time by 16% by tuning Java code.
+
+EDUCATION
+MCA, 2024

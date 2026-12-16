@@ -1,0 +1,24 @@
+Imran Reddy
+Full Stack Developer
+imran.reddy@example.com
+Total experience: 11 years
+
+SUMMARY
+Full Stack Developer with 11 years of experience in JavaScript, React, Node.js.
+
+SKILLS
+JavaScript, React, Node.js, AWS, Docker
+
+EXPERIENCE
+Full Stack Developer, Nimbus Orchard Tech (2021 - Present)
+- Built and maintained features using Docker and AWS.
+- Reduced page or API response time by 49% by tuning AWS code.
+- Wrote automated tests and code reviews for Docker services.
+
+Full Stack Developer, Bluefern Labs (2015 - 2021)
+- Led a team of 6 engineers delivering a Docker platform.
+- Wrote automated tests and code reviews for AWS services.
+- Built and maintained features using JavaScript and Docker.
+
+EDUCATION
+B.Tech Information Technology, 2015

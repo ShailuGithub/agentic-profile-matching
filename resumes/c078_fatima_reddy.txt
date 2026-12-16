@@ -1,0 +1,23 @@
+Fatima Reddy
+.NET Developer
+fatima.reddy@example.com
+Total experience: 4 years
+
+SUMMARY
+.NET Developer with 4 years of experience in C#, ASP.NET, Angular.
+
+SKILLS
+C#, ASP.NET, Angular, Entity Framework, WPF, Docker, Web API
+
+EXPERIENCE
+.NET Developer, Nimbus Orchard Tech (2024 - Present)
+- Reduced page or API response time by 41% by tuning WPF code.
+- Deployed releases and fixed production issues in WPF.
+
+.NET Developer, Tamarind Analytics (2022 - 2024)
+- Wrote automated tests and code reviews for WPF services.
+- Migrated a legacy module to ASP.NET, working with ASP.NET.
+- Reduced page or API response time by 18% by tuning Entity Framework code.
+
+EDUCATION
+B.E. Computer Science, 2022

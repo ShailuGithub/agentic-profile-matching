@@ -1,0 +1,24 @@
+Lakshmi Sharma
+DevOps Engineer
+lakshmi.sharma@example.com
+Total experience: 6 years
+
+SUMMARY
+DevOps Engineer with 6 years of experience in Kubernetes, Linux, Prometheus.
+
+SKILLS
+Kubernetes, Linux, Prometheus, Terraform, Python
+
+EXPERIENCE
+DevOps Engineer, Saffron Grid (2023 - Present)
+- Deployed releases and fixed production issues in Linux.
+- Built and maintained features using Kubernetes and Linux.
+- Migrated a legacy module to Python, working with Terraform.
+
+DevOps Engineer, Cobalt Meadow Solutions (2020 - 2023)
+- Deployed releases and fixed production issues in Python.
+- Wrote automated tests and code reviews for Kubernetes services.
+- Built and maintained features using Prometheus and Python.
+
+EDUCATION
+BCA, 2020

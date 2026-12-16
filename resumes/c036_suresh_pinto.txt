@@ -1,0 +1,19 @@
+Suresh Pinto
+Java Backend Developer
+suresh.pinto@example.com
+Total experience: 1 years
+
+SUMMARY
+Java Backend Developer with 1 years of experience in Java, Spring Boot, SQL.
+
+SKILLS
+Java, Spring Boot, SQL, Hibernate, Docker, Kafka, Microservices
+
+EXPERIENCE
+Java Backend Developer, Tamarind Analytics (2025 - Present)
+- Reduced page or API response time by 38% by tuning Microservices code.
+- Built and maintained features using Hibernate and Docker.
+- Deployed releases and fixed production issues in Kafka.
+
+EDUCATION
+B.Tech Information Technology, 2025

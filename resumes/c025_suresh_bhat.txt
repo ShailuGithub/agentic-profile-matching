@@ -1,0 +1,24 @@
+Suresh Bhat
+DevOps Engineer
+suresh.bhat@example.com
+Total experience: 9 years
+
+SUMMARY
+DevOps Engineer with 9 years of experience in Docker, Kubernetes, Linux.
+
+SKILLS
+Docker, Kubernetes, Linux, Python, Jenkins
+
+EXPERIENCE
+DevOps Engineer, Nimbus Orchard Tech (2022 - Present)
+- Built and maintained features using Linux and Docker.
+- Led a team of 7 engineers delivering a Python platform.
+- Deployed releases and fixed production issues in Kubernetes.
+
+DevOps Engineer, Kestrel Systems (2017 - 2022)
+- Led a team of 2 engineers delivering a Kubernetes platform.
+- Deployed releases and fixed production issues in Jenkins.
+- Wrote automated tests and code reviews for Linux services.
+
+EDUCATION
+B.Tech Information Technology, 2017

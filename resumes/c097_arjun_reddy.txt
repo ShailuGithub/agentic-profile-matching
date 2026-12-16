@@ -1,0 +1,24 @@
+Arjun Reddy
+DevOps Engineer
+arjun.reddy@example.com
+Total experience: 6 years
+
+SUMMARY
+DevOps Engineer with 6 years of experience in Docker, Kubernetes, AWS.
+
+SKILLS
+Docker, Kubernetes, AWS, Python, Terraform, Jenkins, Azure
+
+EXPERIENCE
+DevOps Engineer, Kestrel Systems (2023 - Present)
+- Reduced page or API response time by 22% by tuning AWS code.
+- Wrote automated tests and code reviews for AWS services.
+- Migrated a legacy module to AWS, working with Python.
+
+DevOps Engineer, Cobalt Meadow Solutions (2020 - 2023)
+- Built and maintained features using Azure and Jenkins.
+- Reduced page or API response time by 35% by tuning Docker code.
+- Led a team of 4 engineers delivering a Docker platform.
+
+EDUCATION
+B.Sc Computer Science, 2020

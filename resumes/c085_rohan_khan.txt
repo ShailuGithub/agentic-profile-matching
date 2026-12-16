@@ -1,0 +1,24 @@
+Rohan Khan
+Python Developer
+rohan.khan@example.com
+Total experience: 7 years
+
+SUMMARY
+Python Developer with 7 years of experience in Python, SQL, FastAPI.
+
+SKILLS
+Python, SQL, FastAPI, PostgreSQL, AWS, Django, Celery
+
+EXPERIENCE
+Python Developer, Cobalt Meadow Solutions (2023 - Present)
+- Reduced page or API response time by 29% by tuning SQL code.
+- Wrote automated tests and code reviews for Django services.
+- Built and maintained features using Django and FastAPI.
+
+Python Developer, Cobalt Meadow Solutions (2019 - 2023)
+- Deployed releases and fixed production issues in SQL.
+- Reduced page or API response time by 21% by tuning Django code.
+- Wrote automated tests and code reviews for FastAPI services.
+
+EDUCATION
+BCA, 2019

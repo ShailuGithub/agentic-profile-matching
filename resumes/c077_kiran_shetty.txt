@@ -1,0 +1,24 @@
+Kiran Shetty
+Python Developer
+kiran.shetty@example.com
+Total experience: 9 years
+
+SUMMARY
+Python Developer with 9 years of experience in Python, SQL, Celery.
+
+SKILLS
+Python, SQL, Celery, AWS, pytest
+
+EXPERIENCE
+Python Developer, Kestrel Systems (2022 - Present)
+- Led a team of 8 engineers delivering a Python platform.
+- Reduced page or API response time by 55% by tuning AWS code.
+- Wrote automated tests and code reviews for pytest services.
+
+Python Developer, Harbourlight Digital (2017 - 2022)
+- Led a team of 7 engineers delivering a pytest platform.
+- Deployed releases and fixed production issues in pytest.
+- Wrote automated tests and code reviews for SQL services.
+
+EDUCATION
+B.E. Computer Science, 2017

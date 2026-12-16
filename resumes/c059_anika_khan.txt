@@ -1,0 +1,24 @@
+Anika Khan
+Frontend Developer
+anika.khan@example.com
+Total experience: 7 years
+
+SUMMARY
+Frontend Developer with 7 years of experience in React, JavaScript, GraphQL.
+
+SKILLS
+React, JavaScript, GraphQL, Jest, Redux, Next.js
+
+EXPERIENCE
+Frontend Developer, Bluefern Labs (2023 - Present)
+- Reduced page or API response time by 54% by tuning Next.js code.
+- Built and maintained features using React and JavaScript.
+- Migrated a legacy module to React, working with Redux.
+
+Frontend Developer, Tamarind Analytics (2019 - 2023)
+- Reduced page or API response time by 49% by tuning Jest code.
+- Built and maintained features using React and JavaScript.
+- Wrote automated tests and code reviews for JavaScript services.
+
+EDUCATION
+BCA, 2019

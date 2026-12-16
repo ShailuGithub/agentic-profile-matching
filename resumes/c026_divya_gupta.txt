@@ -1,0 +1,22 @@
+Divya Gupta
+Mobile Developer
+divya.gupta@example.com
+Total experience: 4 years
+
+SUMMARY
+Mobile Developer with 4 years of experience in Flutter, Android, Firebase.
+
+SKILLS
+Flutter, Android, Firebase, Kotlin, Swift, REST APIs
+
+EXPERIENCE
+Mobile Developer, Nimbus Orchard Tech (2024 - Present)
+- Migrated a legacy module to Firebase, working with Firebase.
+- Built and maintained features using Firebase and Kotlin.
+
+Mobile Developer, Tamarind Analytics (2022 - 2024)
+- Reduced page or API response time by 49% by tuning Flutter code.
+- Built and maintained features using REST APIs and Swift.
+
+EDUCATION
+B.Sc Computer Science, 2022

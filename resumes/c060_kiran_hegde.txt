@@ -1,0 +1,24 @@
+Kiran Hegde
+Java Backend Developer
+kiran.hegde@example.com
+Total experience: 12 years
+
+SUMMARY
+Java Backend Developer with 12 years of experience in Java, Spring Boot, SQL.
+
+SKILLS
+Java, Spring Boot, SQL, JUnit, Docker
+
+EXPERIENCE
+Java Backend Developer, Tamarind Analytics (2020 - Present)
+- Led a team of 2 engineers delivering a JUnit platform.
+- Reduced page or API response time by 26% by tuning Docker code.
+- Migrated a legacy module to JUnit, working with Docker.
+
+Java Backend Developer, Nimbus Orchard Tech (2014 - 2020)
+- Deployed releases and fixed production issues in JUnit.
+- Wrote automated tests and code reviews for JUnit services.
+- Led a team of 8 engineers delivering a Spring Boot platform.
+
+EDUCATION
+B.Tech Information Technology, 2014

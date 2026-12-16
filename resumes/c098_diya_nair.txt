@@ -1,0 +1,24 @@
+Diya Nair
+Mobile Developer
+diya.nair@example.com
+Total experience: 11 years
+
+SUMMARY
+Mobile Developer with 11 years of experience in Flutter, Dart, Firebase.
+
+SKILLS
+Flutter, Dart, Firebase, Android, React Native, REST APIs, Kotlin
+
+EXPERIENCE
+Mobile Developer, Kestrel Systems (2021 - Present)
+- Built and maintained features using Kotlin and Dart.
+- Led a team of 7 engineers delivering a Kotlin platform.
+- Migrated a legacy module to React Native, working with Dart.
+
+Mobile Developer, Harbourlight Digital (2015 - 2021)
+- Reduced page or API response time by 29% by tuning Flutter code.
+- Built and maintained features using Dart and Kotlin.
+- Migrated a legacy module to REST APIs, working with REST APIs.
+
+EDUCATION
+B.E. Computer Science, 2015

@@ -1,0 +1,24 @@
+Harish Sharma
+.NET Developer
+harish.sharma@example.com
+Total experience: 11 years
+
+SUMMARY
+.NET Developer with 11 years of experience in C#, ASP.NET, SQL Server.
+
+SKILLS
+C#, ASP.NET, SQL Server, Angular, WPF
+
+EXPERIENCE
+.NET Developer, Cobalt Meadow Solutions (2021 - Present)
+- Deployed releases and fixed production issues in C#.
+- Migrated a legacy module to SQL Server, working with WPF.
+- Built and maintained features using ASP.NET and ASP.NET.
+
+.NET Developer, Tamarind Analytics (2015 - 2021)
+- Migrated a legacy module to C#, working with ASP.NET.
+- Built and maintained features using Angular and WPF.
+- Deployed releases and fixed production issues in WPF.
+
+EDUCATION
+BCA, 2015

@@ -1,0 +1,19 @@
+Jane Dsouza
+Frontend Developer
+jane.dsouza@example.com
+Total experience: 3 years
+
+SUMMARY
+Frontend Developer with 3 years of experience in React, JavaScript, CSS.
+
+SKILLS
+React, JavaScript, CSS, Vue
+
+EXPERIENCE
+Frontend Developer, Saffron Grid (2023 - Present)
+- Migrated a legacy module to JavaScript, working with JavaScript.
+- Reduced page or API response time by 47% by tuning Vue code.
+- Wrote automated tests and code reviews for React services.
+
+EDUCATION
+BCA, 2023

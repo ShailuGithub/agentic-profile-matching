@@ -1,0 +1,24 @@
+Harish Hegde
+Java Backend Developer
+harish.hegde@example.com
+Total experience: 8 years
+
+SUMMARY
+Java Backend Developer with 8 years of experience in Spring Boot, SQL, Microservices.
+
+SKILLS
+Spring Boot, SQL, Microservices, Kafka, Hibernate, PostgreSQL, JUnit
+
+EXPERIENCE
+Java Backend Developer, Bluefern Labs (2022 - Present)
+- Wrote automated tests and code reviews for Spring Boot services.
+- Deployed releases and fixed production issues in Kafka.
+- Migrated a legacy module to JUnit, working with Hibernate.
+
+Java Backend Developer, Quillstone Software (2018 - 2022)
+- Wrote automated tests and code reviews for Hibernate services.
+- Led a team of 5 engineers delivering a Hibernate platform.
+- Deployed releases and fixed production issues in SQL.
+
+EDUCATION
+B.E. Computer Science, 2018

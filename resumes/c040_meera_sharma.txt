@@ -1,0 +1,24 @@
+Meera Sharma
+Data Engineer
+meera.sharma@example.com
+Total experience: 8 years
+
+SUMMARY
+Data Engineer with 8 years of experience in Python, SQL, Spark.
+
+SKILLS
+Python, SQL, Spark, Kafka, AWS, Snowflake
+
+EXPERIENCE
+Data Engineer, Bluefern Labs (2022 - Present)
+- Deployed releases and fixed production issues in Snowflake.
+- Built and maintained features using SQL and AWS.
+- Wrote automated tests and code reviews for SQL services.
+
+Data Engineer, Harbourlight Digital (2018 - 2022)
+- Built and maintained features using Spark and SQL.
+- Migrated a legacy module to Snowflake, working with SQL.
+- Reduced page or API response time by 31% by tuning Spark code.
+
+EDUCATION
+BCA, 2018

@@ -1,0 +1,24 @@
+Nisha Sharma
+.NET Developer
+nisha.sharma@example.com
+Total experience: 9 years
+
+SUMMARY
+.NET Developer with 9 years of experience in C#, ASP.NET, SQL Server.
+
+SKILLS
+C#, ASP.NET, SQL Server, Azure, Web API, Entity Framework, Angular, Docker
+
+EXPERIENCE
+.NET Developer, Quillstone Software (2022 - Present)
+- Deployed releases and fixed production issues in Angular.
+- Reduced page or API response time by 57% by tuning ASP.NET code.
+- Migrated a legacy module to SQL Server, working with SQL Server.
+
+.NET Developer, Kestrel Systems (2017 - 2022)
+- Built and maintained features using Azure and Docker.
+- Led a team of 7 engineers delivering a Web API platform.
+- Wrote automated tests and code reviews for Entity Framework services.
+
+EDUCATION
+B.Tech Information Technology, 2017

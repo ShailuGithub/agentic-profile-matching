@@ -1,0 +1,24 @@
+Nisha Gupta
+DevOps Engineer
+nisha.gupta@example.com
+Total experience: 12 years
+
+SUMMARY
+DevOps Engineer with 12 years of experience in Docker, Kubernetes, Linux.
+
+SKILLS
+Docker, Kubernetes, Linux, AWS, Prometheus, Ansible, Python, Terraform
+
+EXPERIENCE
+DevOps Engineer, Kestrel Systems (2020 - Present)
+- Migrated a legacy module to AWS, working with Docker.
+- Reduced page or API response time by 35% by tuning Prometheus code.
+- Deployed releases and fixed production issues in Prometheus.
+
+DevOps Engineer, Saffron Grid (2014 - 2020)
+- Reduced page or API response time by 59% by tuning Prometheus code.
+- Wrote automated tests and code reviews for Linux services.
+- Built and maintained features using Ansible and AWS.
+
+EDUCATION
+BCA, 2014

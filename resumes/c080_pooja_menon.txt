@@ -1,0 +1,24 @@
+Pooja Menon
+Data Engineer
+pooja.menon@example.com
+Total experience: 6 years
+
+SUMMARY
+Data Engineer with 6 years of experience in Python, SQL, Spark.
+
+SKILLS
+Python, SQL, Spark, Hadoop, dbt
+
+EXPERIENCE
+Data Engineer, Quillstone Software (2023 - Present)
+- Migrated a legacy module to Spark, working with dbt.
+- Built and maintained features using Python and Hadoop.
+- Deployed releases and fixed production issues in Python.
+
+Data Engineer, Cobalt Meadow Solutions (2020 - 2023)
+- Led a team of 5 engineers delivering a Spark platform.
+- Built and maintained features using Python and SQL.
+- Wrote automated tests and code reviews for dbt services.
+
+EDUCATION
+BCA, 2020

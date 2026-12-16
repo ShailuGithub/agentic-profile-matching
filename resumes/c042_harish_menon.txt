@@ -1,0 +1,24 @@
+Harish Menon
+Mobile Developer
+harish.menon@example.com
+Total experience: 5 years
+
+SUMMARY
+Mobile Developer with 5 years of experience in Flutter, Dart, REST APIs.
+
+SKILLS
+Flutter, Dart, REST APIs, Firebase, React Native, Swift
+
+EXPERIENCE
+Mobile Developer, Harbourlight Digital (2024 - Present)
+- Built and maintained features using Flutter and Swift.
+- Deployed releases and fixed production issues in Dart.
+- Migrated a legacy module to React Native, working with Swift.
+
+Mobile Developer, Saffron Grid (2021 - 2024)
+- Deployed releases and fixed production issues in Swift.
+- Led a team of 2 engineers delivering a Firebase platform.
+- Wrote automated tests and code reviews for Dart services.
+
+EDUCATION
+BCA, 2021

@@ -1,0 +1,24 @@
+Lakshmi Menon
+Python Developer
+lakshmi.menon@example.com
+Total experience: 10 years
+
+SUMMARY
+Python Developer with 10 years of experience in Python, SQL, Celery.
+
+SKILLS
+Python, SQL, Celery, Django, Docker, Flask
+
+EXPERIENCE
+Python Developer, Quillstone Software (2021 - Present)
+- Built and maintained features using Django and SQL.
+- Wrote automated tests and code reviews for Python services.
+- Led a team of 4 engineers delivering a Flask platform.
+
+Python Developer, Kestrel Systems (2016 - 2021)
+- Wrote automated tests and code reviews for Python services.
+- Led a team of 3 engineers delivering a Docker platform.
+- Migrated a legacy module to SQL, working with Docker.
+
+EDUCATION
+B.Tech Information Technology, 2016

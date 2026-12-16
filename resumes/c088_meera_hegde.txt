@@ -1,0 +1,18 @@
+Meera Hegde
+Data Engineer
+meera.hegde@example.com
+Total experience: 2 years
+
+SUMMARY
+Data Engineer with 2 years of experience in Python, Spark, Hadoop.
+
+SKILLS
+Python, Spark, Hadoop, Kafka, Snowflake
+
+EXPERIENCE
+Data Engineer, Cobalt Meadow Solutions (2024 - Present)
+- Reduced page or API response time by 47% by tuning Python code.
+- Built and maintained features using Snowflake and Kafka.
+
+EDUCATION
+B.E. Computer Science, 2024

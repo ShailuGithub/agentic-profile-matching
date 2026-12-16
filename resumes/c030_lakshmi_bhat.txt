@@ -1,0 +1,23 @@
+Lakshmi Bhat
+.NET Developer
+lakshmi.bhat@example.com
+Total experience: 4 years
+
+SUMMARY
+.NET Developer with 4 years of experience in C#, ASP.NET, SQL Server.
+
+SKILLS
+C#, ASP.NET, SQL Server, WPF, Entity Framework, Docker, Angular
+
+EXPERIENCE
+.NET Developer, Saffron Grid (2024 - Present)
+- Reduced page or API response time by 59% by tuning Angular code.
+- Built and maintained features using ASP.NET and Angular.
+
+.NET Developer, Harbourlight Digital (2022 - 2024)
+- Migrated a legacy module to C#, working with SQL Server.
+- Built and maintained features using ASP.NET and Entity Framework.
+- Deployed releases and fixed production issues in C#.
+
+EDUCATION
+B.E. Computer Science, 2022

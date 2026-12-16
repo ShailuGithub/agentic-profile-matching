@@ -1,0 +1,24 @@
+Suresh Iyer
+Java Backend Developer
+suresh.iyer@example.com
+Total experience: 10 years
+
+SUMMARY
+Java Backend Developer with 10 years of experience in Java, Spring Boot, SQL.
+
+SKILLS
+Java, Spring Boot, SQL, PostgreSQL, AWS
+
+EXPERIENCE
+Java Backend Developer, Cobalt Meadow Solutions (2021 - Present)
+- Led a team of 2 engineers delivering a Java platform.
+- Wrote automated tests and code reviews for Java services.
+- Reduced page or API response time by 53% by tuning Java code.
+
+Java Backend Developer, Harbourlight Digital (2016 - 2021)
+- Led a team of 4 engineers delivering a PostgreSQL platform.
+- Built and maintained features using AWS and PostgreSQL.
+- Deployed releases and fixed production issues in PostgreSQL.
+
+EDUCATION
+BCA, 2016

@@ -1,0 +1,24 @@
+Divya Menon
+.NET Developer
+divya.menon@example.com
+Total experience: 9 years
+
+SUMMARY
+.NET Developer with 9 years of experience in C#, ASP.NET, SQL Server.
+
+SKILLS
+C#, ASP.NET, SQL Server, Azure, Entity Framework, Web API, Angular, Docker
+
+EXPERIENCE
+.NET Developer, Kestrel Systems (2022 - Present)
+- Migrated a legacy module to Docker, working with Azure.
+- Deployed releases and fixed production issues in Docker.
+- Built and maintained features using C# and Docker.
+
+.NET Developer, Harbourlight Digital (2017 - 2022)
+- Wrote automated tests and code reviews for ASP.NET services.
+- Deployed releases and fixed production issues in SQL Server.
+- Built and maintained features using Web API and Angular.
+
+EDUCATION
+B.Tech Information Technology, 2017

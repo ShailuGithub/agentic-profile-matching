@@ -1,0 +1,18 @@
+Kiran Nair
+Java Backend Developer
+kiran.nair@example.com
+Total experience: 2 years
+
+SUMMARY
+Java Backend Developer with 2 years of experience in Java, SQL, Hibernate.
+
+SKILLS
+Java, SQL, Hibernate, Redis, Docker
+
+EXPERIENCE
+Java Backend Developer, Quillstone Software (2024 - Present)
+- Built and maintained features using SQL and SQL.
+- Deployed releases and fixed production issues in Docker.
+
+EDUCATION
+BCA, 2024
