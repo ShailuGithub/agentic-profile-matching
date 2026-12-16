@@ -46,54 +46,22 @@ graph as the command line.
 ## State diagram
 
 ```mermaid
-graph TD;
-	__start__([<p>__start__</p>]):::first
-	parse_jd(parse_jd)
-	extract_requirements(extract_requirements)
-	search_resumes(search_resumes)
-	rank_candidates(rank_candidates)
-	generate_report(generate_report)
-	human_feedback(human_feedback)
-	understand(understand)
-	apply_feedback(apply_feedback)
-	compare(compare)
-	explain(explain)
-	questions(questions)
-	show_resume(show_resume)
-	deep_analysis(deep_analysis)
-	recommend(recommend)
-	search_resume(search_resume)
-	__end__([<p>__end__</p>]):::last
-	__start__ --> parse_jd;
-	apply_feedback -.-> human_feedback;
-	apply_feedback -.-> search_resumes;
-	compare --> human_feedback;
-	deep_analysis -.-> human_feedback;
-	deep_analysis -.-> recommend;
-	explain --> human_feedback;
-	extract_requirements --> search_resumes;
-	generate_report --> human_feedback;
-	human_feedback --> understand;
-	parse_jd --> extract_requirements;
-	questions --> human_feedback;
-	rank_candidates --> generate_report;
-	recommend --> human_feedback;
-	search_resume --> human_feedback;
-	search_resumes --> rank_candidates;
-	show_resume --> human_feedback;
-	understand -.-> __end__;
-	understand -.-> apply_feedback;
-	understand -.-> compare;
-	understand -.-> deep_analysis;
-	understand -.-> explain;
-	understand -.-> human_feedback;
-	understand -.-> questions;
-	understand -.-> search_resume;
-	understand -.-> show_resume;
-	classDef default fill:#f2f0ff,line-height:1.2
-	classDef first fill-opacity:0
-	classDef last fill:#bfb6fc
+flowchart TD
+    A([Job description]) --> parse_jd --> extract_requirements --> search_resumes
+    search_resumes --> rank_candidates --> generate_report --> human_feedback
+    human_feedback -->|your message| understand
+
+    understand -->|change requirements| apply_feedback --> search_resumes
+    understand -->|ask about candidates| answer["compare / explain / questions /<br/>show_resume / search_resume"]
+    understand -->|full screening| deep_analysis --> recommend
+    understand -->|done| Z([End])
+
+    answer --> human_feedback
+    recommend --> human_feedback
 ```
+
+This is a simplified view: the five answer nodes share one box, and the paths for a model error are
+left out. The full graph generated from the code is in [docs/state_diagram.mmd](docs/state_diagram.mmd).
 
 `human_feedback` pauses the graph with `interrupt()`. `understand` reads the reply and picks the
 next node. The state keeps the conversation history, the requirements, the ranked candidates with
